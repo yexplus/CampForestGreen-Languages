@@ -1,3 +1,5 @@
+![camp forest green languages](logo.png)
+
 # camp forest green languages
 
 17 languages for camp forest green, restored and completed. fan made, not affiliated with the developers.
