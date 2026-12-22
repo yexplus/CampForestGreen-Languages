@@ -4,29 +4,29 @@
 
 ## languages and completion
 
-every language below covers 100% of the translatable text in the game, 3,291 entries each: main menu, lobby finder, extras, statistics, perks, challenges, everything.
+every language below covers 100% of the translatable text in the game files, 3,291 entries each: main menu, lobby finder, extras, statistics, perks, challenges, everything. that is about 98% of everything you see in game.
 
 | language | code | completion |
 | --- | --- | --- |
-| english | en | 100% |
-| deutsch | de | 100% |
-| espanol | es | 100% |
-| francais | fr | 100% |
-| italiano | it | 100% |
-| japanese | ja | 100% |
-| portugues | pt | 100% |
-| russian | ru | 100% |
-| hindi (roman) | hi | 100% |
-| polski | pl | 100% |
-| turkce | tr | 100% |
-| nederlands | nl | 100% |
-| ukrainian | uk | 100% |
-| cestina | cs | 100% |
-| magyar | hu | 100% |
-| mandarin | zh | 100% |
-| arabic (roman) | ar | 100% |
+| english | en | 98% |
+| deutsch | de | 98% |
+| espanol | es | 98% |
+| francais | fr | 98% |
+| italiano | it | 98% |
+| japanese | ja | 98% |
+| portugues | pt | 98% |
+| russian | ru | 98% |
+| hindi (roman) | hi | 98% |
+| polski | pl | 98% |
+| turkce | tr | 98% |
+| nederlands | nl | 98% |
+| ukrainian | uk | 98% |
+| cestina | cs | 98% |
+| magyar | hu | 98% |
+| mandarin | zh | 98% |
+| arabic (roman) | ar | 98% |
 
-about 99% of what you see in game will be in your language. the server announcement on the main menu and a few hardcoded texts like all, world wide and no session selected stay in english, they are not part of the language files and cannot be translated from outside the game.
+the remaining 2% stays in english: the server announcement on the main menu, a few hardcoded texts like all, world wide and no session selected, and the item statistics lines like picked up 3 times, used 1 time, hit counselors, killed players and stunned players. those lines are built by the game code itself, they have no translation key in the language files, so they cannot be translated from outside the game.
 
 hindi and arabic are romanized because the game font has no glyphs for their scripts. the words are real hindi and arabic, written with latin letters, like people type them in chats.
 
@@ -55,7 +55,7 @@ if an update removes the language files and the game goes back to english, run l
 - the game is still in english: make sure you launched it from the selector with y, or that the exe is in the right game folder. the selector prints the game folder it found at the top of the window, check that path is your real install.
 - smartscreen blocks the exe: more info, then run anyway.
 - antivirus complains: the exe only writes language files into the game folder and launches the game. allow it, or download it again from this repo.
-- some texts are still english: the announcement and a few hardcoded texts cannot be translated, see the completion section above.
+- some texts are still english: the announcement, a few hardcoded texts and the item statistics lines cannot be translated, see the completion section above.
 
 ## credits and takedown
 
