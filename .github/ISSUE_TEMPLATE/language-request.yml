@@ -1,0 +1,19 @@
+name: language request
+description: ask for a new language, or suggest something else
+title: "[request] "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: which language?
+      placeholder: for example korean, greek, romanian...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: anything else?
+      description: why this language, or any other suggestion
+    validations:
+      required: false

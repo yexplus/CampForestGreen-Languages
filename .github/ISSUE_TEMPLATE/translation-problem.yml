@@ -1,0 +1,44 @@
+name: translation problem
+description: a word or sentence is wrong, weird or still in english
+title: "[translation] "
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: language
+      options:
+        - english
+        - german
+        - spanish
+        - french
+        - italian
+        - japanese
+        - portuguese
+        - russian
+        - hindi (romanized)
+        - polish
+        - turkish
+        - dutch
+        - ukrainian
+        - czech
+        - hungarian
+        - mandarin
+        - arabic (romanized)
+    validations:
+      required: true
+  - type: textarea
+    id: wrong-text
+    attributes:
+      label: what does it say, and where?
+      description: copy the wrong text and tell me where you saw it (menu, lobby finder, statistics...)
+      placeholder: in the main menu it says "..." but it should say "..."
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: screenshot
+      description: drag a screenshot here if you can
+    validations:
+      required: false

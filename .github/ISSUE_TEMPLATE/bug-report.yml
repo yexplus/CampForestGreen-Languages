@@ -1,0 +1,53 @@
+name: bug report
+description: something is broken, shows ????? or the game is still in english
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: language
+      description: which language were you using?
+      options:
+        - english
+        - german
+        - spanish
+        - french
+        - italian
+        - japanese
+        - portuguese
+        - russian
+        - hindi (romanized)
+        - polish
+        - turkish
+        - dutch
+        - ukrainian
+        - czech
+        - hungarian
+        - mandarin
+        - arabic (romanized)
+        - none / installation problem
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: what happened?
+      description: tell me what you did, and what you expected to see
+      placeholder: i installed everything with option 18, launched the game, and the menu is still in english
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: screenshot
+      description: drag a screenshot here if you can, it helps a lot for ????? problems
+    validations:
+      required: false
+  - type: input
+    id: game-version
+    attributes:
+      label: game version
+      description: if you know it, for example 3.5.3
+    validations:
+      required: false
