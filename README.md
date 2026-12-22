@@ -42,6 +42,8 @@ you need: camp forest green installed, and languageselector.exe from the release
 6. it asks if you want to launch the game. type y and press enter to play right away in your language, or n to close.
 7. done. the game starts in the language you picked.
 
+the game also detects your windows language by itself. if your windows is in one of the 17 languages and you installed all languages with option 18, just launch the game normally and it opens in your language, no selector needed after that. the selector launch is for forcing a language different from your windows language.
+
 ## switching language later
 
 run languageselector.exe again and pick another number. that is it, nothing to uninstall.
