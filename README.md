@@ -8,7 +8,7 @@ every language below covers 100% of the translatable text in the game files, 3,2
 
 | language | code | completion |
 | --- | --- | --- |
-| english | en | 98% |
+| english | en | 100% |
 | deutsch | de | 98% |
 | espanol | es | 98% |
 | francais | fr | 98% |
