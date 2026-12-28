@@ -27,12 +27,12 @@ every language below covers 100% of the translatable text in the game files, 3,4
 | magyar | hu | 99% |
 | mandarin | zh | 99% |
 | arabic (roman) | ar | 99% |
-| romana | ro | 99% |
-| suomi | fi | 99% |
-| svenska | sv | 99% |
-| dansk | da | 99% |
-| norsk | nb | 99% |
-| bahasa indonesia | id | 99% |
+| **romana (new in v1.1.0)** | ro | 99% |
+| **suomi (new in v1.1.0)** | fi | 99% |
+| **svenska (new in v1.1.0)** | sv | 99% |
+| **dansk (new in v1.1.0)** | da | 99% |
+| **norsk (new in v1.1.0)** | nb | 99% |
+| **bahasa indonesia (new in v1.1.0)** | id | 99% |
 
 the remaining 1% stays in english: the server announcement on the main menu, and a few hardcoded texts like all, world wide and in. those are built by the game code itself or sent by the server, they have no translation key in the language files, so they cannot be translated from outside the game.
 
