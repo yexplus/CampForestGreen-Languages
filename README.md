@@ -2,11 +2,11 @@
 
 # camp forest green languages
 
-17 languages for camp forest green, restored and completed. fan made, not affiliated with the developers.
+23 languages for camp forest green, restored and completed. fan made, not affiliated with the developers.
 
 ## languages and completion
 
-every language below covers 100% of the translatable text in the game files, 3,477 entries each: main menu, lobby finder, extras, statistics, item statistics, counselor bios, loading tips, perks, challenges, everything. that is about 99% of everything you see in game.
+every language below covers 100% of the translatable text in the game files, 3,498 entries each, updated for game version 3.7: main menu, lobby finder, extras, statistics, item statistics, counselor bios, loading tips, perks, challenges, everything. that is about 99% of everything you see in game.
 
 | language | code | completion |
 | --- | --- | --- |
@@ -27,6 +27,12 @@ every language below covers 100% of the translatable text in the game files, 3,4
 | magyar | hu | 99% |
 | mandarin | zh | 99% |
 | arabic (roman) | ar | 99% |
+| romana | ro | 99% |
+| suomi | fi | 99% |
+| svenska | sv | 99% |
+| dansk | da | 99% |
+| norsk | nb | 99% |
+| bahasa indonesia | id | 99% |
 
 the remaining 1% stays in english: the server announcement on the main menu, and a few hardcoded texts like all, world wide and in. those are built by the game code itself or sent by the server, they have no translation key in the language files, so they cannot be translated from outside the game.
 
@@ -40,11 +46,11 @@ you need: camp forest green installed, and languageselector.exe from the release
 2. find your game folder. if you use the launcher, it is usually here: c:\users\yourname\appdata\local\iknowimiconic\campforestgreenlauncher\games\cfg-live. appdata is hidden by default, press windows+r, type %localappdata% and press enter to open it.
 3. move languageselector.exe into that game folder, next to the campforestgreen folder. if you cannot find the folder, leave the exe in your downloads, it also checks the default launcher location by itself.
 4. double click languageselector.exe. if windows smartscreen says windows protected your pc, click more info, then run anyway. the exe is not signed, that is why windows complains.
-5. a black window opens with the list of 17 languages. type the number of your language and press enter. type 18 if you want to install all languages at once.
+5. a black window opens with the list of 23 languages. type the number of your language and press enter. type 24 if you want to install all languages at once.
 6. it asks if you want to launch the game. type y and press enter to play right away in your language, or n to close.
 7. done. the game starts in the language you picked.
 
-the game also detects your windows language by itself. if your windows is in one of the 17 languages and you installed all languages with option 18, just launch the game normally and it opens in your language, no selector needed after that. the selector launch is for forcing a language different from your windows language.
+the game also detects your windows language by itself. if your windows is in one of the 23 languages and you installed all languages with option 24, just launch the game normally and it opens in your language, no selector needed after that. the selector launch is for forcing a language different from your windows language.
 
 ## switching language later
 
