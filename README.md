@@ -2,7 +2,7 @@
 
 # camp forest green languages
 
-23 languages for camp forest green, restored and completed. **for game version v3.7 and newer.** fan made, not affiliated with the developers.
+23 languages for camp forest green, restored and completed. **for game version v3.7+.** fan made, not affiliated with the developers.
 
 ## languages and completion
 
